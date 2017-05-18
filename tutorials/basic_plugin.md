@@ -1,4 +1,4 @@
-Basic Plugin {#tutorial_basic_plugin}
+Basic Plugin
 ============
 
 [Robot Scene File](data/robo.scn)

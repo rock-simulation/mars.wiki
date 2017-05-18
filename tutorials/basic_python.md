@@ -1,4 +1,4 @@
-Basic Python {#tutorial_basic_python}
+Basic Python
 ============
 
 [Robot Scene File](data/robo.scn)
