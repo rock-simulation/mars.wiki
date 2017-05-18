@@ -19,5 +19,5 @@ After MARS is installed you can find a mars_default configuration folder in $MAR
 
 ## Tutorials
 
-[Basic Plugin](tutorials/basic_plugin)
-[Basic Python](tutorials/basic_python)
+[Basic Plugin](basic_plugin)
+[Basic Python](basic_python)
