@@ -1,9 +1,9 @@
 MARS is compatible with the following formats:
  - [URDF](http://wiki.ros.org/urdf)
  - [SMURF](http://github.com/rock-simulation/smurf_parser)
- - [SMURF Scenes (SMURFS)](@ref smurfs)
- - [SMURF SVG Scenes (SMURFS SVG)](@ref smurfs_svg)
- - [MARS Scenes](@ref mars_scenes)
+ - [SMURF Scenes (SMURFS)](SMURF%20Scenes)
+ - [SMURF SVG Scenes (SMURFS SVG)](SMURF%20SVG)
+ - [MARS Scenes](MARS%20Scenes)
  - [OBJ](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
  - [STL](http://en.wikipedia.org/wiki/STL_%28file_format%29)
 
