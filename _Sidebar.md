@@ -1,4 +1,4 @@
-#![Phobos](https://github.com/rock-simulation/phobos/wiki/img/phobos_logo_small.png)
+![MARS](https://github.com/rock-simulation/mars/raw/master/doc/src/images/logo_v2_wob.png)
 
 - [Home](Home)
 
