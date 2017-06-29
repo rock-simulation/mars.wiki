@@ -2,7 +2,7 @@ MARS is compatible with the following formats:
  - [URDF](http://wiki.ros.org/urdf)
  - [SMURF](http://github.com/rock-simulation/smurf_parser)
  - [SMURF Scenes (SMURFS)](SMURF%20Scenes)
- - [SMURF SVG Scenes (SMURFS SVG)](SMURF%20SVG)
+ - [SMURF SVG Scenes (SMURFS SVG)](SMURF%20SVG%20Scenes)
  - [MARS Scenes](MARS%20Scenes)
  - [OBJ](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
  - [STL](http://en.wikipedia.org/wiki/STL_%28file_format%29)
@@ -29,7 +29,7 @@ You can find the SMURF format documentation on the [GitHub repository of the SMU
 
 ## SMURF SVG Scenes (SMURFS SVG)
 
-[SMURF SVG scenes](SMURF%20SVG) use SVG files to position entities defined in YAML.
+[SMURF SVG scenes](SMURF%20SVG%20Scenes) use SVG files to position entities defined in YAML.
 
 
 ## MARS Scenes
