@@ -8,7 +8,7 @@
 
 ## Tutorials
 - [Basic Plugin Creation](Basic%20Plugin)
-- [Basic use of Python scripting](Basic%20Plugin)
+- [Basic use of Python scripting](Basic%20Python)
 
 ## Simulation Models
 - [Compatible Formats](Formats)
