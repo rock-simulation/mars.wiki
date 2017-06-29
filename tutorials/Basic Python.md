@@ -1,12 +1,9 @@
-Basic Python
-============
-
 [Robot Scene File](data/robo.scn)
 
 ## Introduction
 
 A first version of using python scripts to control the simulation is
-implemented with the ´PythonMars´ plugin. It allows to read sensors
+implemented with the *PythonMars* plugin. It allows to read sensors
 and write motor valus via python. This way it is possible to change the
 controller while the simulation is running. Additionally, text can be
 rendered onto the 3D window and lines and pointclouds can be drawn into
@@ -25,7 +22,7 @@ Open a terminal and source your environment:
 
 ## Install
 
-To install the ´PythonMars´ plugin via pybob use:
+To install the *PythonMars* plugin via pybob use:
 
     bob-install simulation/mars/plugins/PythonMars
 
@@ -71,7 +68,7 @@ Then we create the folder ´python´ and create the mars_plugin.py:
 
 Add the following code to the file:
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{.py}
+```python
 from mars_interface import *
 
 def init():
@@ -118,9 +115,9 @@ def update(marsData):
     clearLines("debug")
     appendLines("debug", x, y, 0.2)
     appendLines("debug", 0., 0., 0.2)
-    
+
     return sendDict()
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 
 Start the simulation while loading the scene:

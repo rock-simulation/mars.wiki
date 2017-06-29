@@ -1,5 +1,10 @@
-MARS (Machina Arte Robotum Simulans) is a cross-platform simulation and visualisation tool created for robotics research. It runs on (Ubuntu) Linux, Mac and Windows and consists of a core framework containing all main simulation components, a GUI (based on [Qt](http://qt-project.org)), 3D visualization (using [OSG](http://www.openscenegraph.org)) and a physics core (based on [ODE](http://www.ode.org). MARS is designed in a modular manner and can be used very flexibly, e.g. by running the physics simulation without visualization and GUI.
+![mars_logo](images/mars_logo.png)
+
+MARS (*Machina Arte Robotum Simulans*) is a cross-platform simulation and visualisation tool created for robotics research. It runs on (Ubuntu) Linux, Mac and Windows and consists of a core framework containing all main simulation components, a GUI (based on [Qt](http://qt-project.org)), 3D visualization (using [OSG](http://www.openscenegraph.org)) and a physics core (based on [ODE](http://www.ode.org). MARS is designed in a modular manner and can be used very flexibly, e.g. by running the physics simulation without visualization and GUI.
+
 It is possible to extend MARS writing your own plugins and many plugins introducing various functionality such as HUDs or custom ground reaction forces already exist - and it's easy to write your own.
+
+![mars_logo](/work/mars/mars.wiki/images/logo_dfki_uni_bremen.png))
 
 ## Installation
 
@@ -11,13 +16,10 @@ MARS is distributed under the [Lesser GNU Public License (LGPL)](https://www.gnu
 
 ## Launch
 
-After MARS is installed you can find a mars_default configuration folder in $MARS_DEV_ROOT/install/configuration. To launch MARS open a Terminal (on Windows an msys shell) and type:
+After MARS is installed, open a terminal (or *msys* shell on Windows) in your root folder and run it:
 
+```shell
     cd $MARS_DEV_ROOT
     . env.sh
     mars_app
-
-## Tutorials
-
-- [Basic Plugin](basic_plugin)
-- [Basic Python](basic_python)
+```

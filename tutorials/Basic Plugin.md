@@ -1,6 +1,3 @@
-Basic Plugin
-============
-
 [Robot Scene File](data/robo.scn)
 
 ## Introduction
@@ -20,21 +17,23 @@ the folder where you installed MARS. You should also have a simulation scene
 or SMURF file to load into the simulation.
 Open a terminal and source your environment:
 
-    cd MARS_DEV_ROOT
-    . env.sh
+```shell
+cd MARS_DEV_ROOT
+. env.sh
+```
 
-## Basic Plugin
-
-### Create and build a new plugin
+## Create and build a new plugin
 
 To setup your first plugin you can use a script which will create a new
 plugin:
 
-    cd simulation/mars/plugins/plugin_template
-    ./cnp.sh
+```shell
+cd simulation/mars/plugins/plugin_template
+./cnp.sh
+```
 
 The script will ask you for the project name, from which it will also
-try to derive the class name of the main c++ class.
+try to derive the class name of the main C++ class.
 
 > NOTE: In project names, be sure to avoid special
 characters such as **"**, **&** and so on. They may cause problems in the
@@ -54,10 +53,12 @@ plugin for a first test if everything went well.  To install the
 plugin you have to use "make install" within the newly created build
 folder.
 
-    cd MARS_DEV_ROOT/mars/plugins/basic_plugin
-    ./build.sh
-    cd build
-    make install
+```shell
+cd MARS_DEV_ROOT/mars/plugins/basic_plugin
+./build.sh
+cd build
+make install
+```
 
 If you want to create a custom configuration to work with your plugin,
 copy the "mars_default" configuration to "mars_basic_plugin", rename your
@@ -69,12 +70,14 @@ is started from within that configuration folder. Alternatively, you can start
 ´mars_app´ from anywhere and pass the configuration folder:
 ´mars_app -C path_to_configuration´.
 
-    cd MARS_DEV_ROOT/install/configuration
-    cp -r mars_default mars_basic_plugin
-    cd mars_basic_plugin
-    cp other_libs.txt.example other_libs.txt
-    cp core_libs.txt.example core_libs.txt
-    echo "basic_plugin" >> other_libs.txt
+```shell
+cd MARS_DEV_ROOT/install/configuration
+cp -r mars_default mars_basic_plugin
+cd mars_basic_plugin
+cp other_libs.txt.example other_libs.txt
+cp core_libs.txt.example core_libs.txt
+echo "basic_plugin" >> other_libs.txt
+```
 
 Content of other_libs.txt:
 
@@ -86,45 +89,44 @@ Content of other_libs.txt:
     basic_plugin
 
 Start the simulation:
-
-    mars_app
+```shell
+mars_app
+```
 
 Currently the plugin does not do anything, but it should show up in
 the list of loaded plugins which you can find under the menu entry:
 File->Library Info...
 
 
-### Adapt the plugin
+## Adapt the plugin
 
-In the "MARS_DEV_ROOT/mars/plugins/basic_plugin/src/BasicPlugin.cpp"
-you will find a "init()" function that is called by the simulation to
+In *MARS_DEV_ROOT/mars/plugins/basic_plugin/src/BasicPlugin.cpp*
+you will find the funciton `init()` that is called by the simulation to
 initialize the plugin.  If your initialization code depends on the
-simulation or other plugins you should rather perform it in the init()
+simulation or other plugins you should rather perform it in the `init()`
 function than in the constructor as the other modules may not be in a
-defined state, yet.  Just comment in the loadScene line with the path to
+defined state, yet.  Just comment in the `loadScene` line with the path to
 your scene file.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{.cpp}
+```c++
 void BasicPlugin::init() {
     // Load a scene file:
     control->sim->loadScene("robo.scn");
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
-In this tutorial we are going to access the motors and sensors of the
-simulation.  To do that we first need to include the corresponding
-interfaces:
+For the purpose of this tutorial we are going to access the motors and sensors of the simulation.  To do that we first need to include the corresponding interfaces:
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{.cpp}
+```c++
 #include <mars/interfaces/sim/MotorManagerInterface.h>
 #include <mars/interfaces/sim/SensorManagerInterface.h>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
 To control the robot in the simulation you can set motor values in the
 update callback.  The update callback is triggered by the simulation
 thread giving the simulation step time as parameter.  Here we can set
 some motor values:
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{.cpp}
+```c++
 void BasicPlugin::update(sReal time_ms) {
     static unsigned long id1 = control->motors->getID("motor_left");
     static unsigned long id2 = control->motors->getID("motor_right");
@@ -132,18 +134,19 @@ void BasicPlugin::update(sReal time_ms) {
     control->motors->setMotorValue(id1, 1.0);
     control->motors->setMotorValue(id2, 3.0);
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
-After doing "make install" in
-"MARS_DEV_ROOT/mars/plugins/basic_plugin/build" we should have a
-small robot driving in circles when we start the simulation.
+After running
 
-In the next step we want to read the sensor values from the laser
-scanner to create a wall following behavior.  We can access the sensor
-values by the id the sensor gets when it is loaded into the
-simulation:
+```shell
+make install
+```
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{.cpp}
+in *MARS_DEV_ROOT/mars/plugins/basic_plugin/build* we should have a small robot driving in circles when we start the simulation.
+
+In the next step we want to read the sensor values from the laser scanner to create a wall following behavior. We can access the sensor values by the id the sensor gets when it is loaded into the simulation:
+
+```c++
 void BasicPlugin::update(sReal time_ms) {
     static unsigned long id1 = control->motors->getID("motor_left");
     static unsigned long id2 = control->motors->getID("motor_right");
@@ -152,15 +155,11 @@ void BasicPlugin::update(sReal time_ms) {
     control->motors->setMotorValue(id1, 1.0);
     control->motors->setMotorValue(id2, 3.0);
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
-The "getSensorData()" methods takes the sensor id and a pointer to a
-unallocated sReal pointer as arguments.  It will allocate memory for
-the sensor data but the caller (in this case that is you) is
-responsible for freeing the memory after reading the sensor data.  The
-method returns the number of values representing the sensor data.
+The `getSensorData()` methods takes the sensor `id` and a pointer to a unallocated `sReal` pointer as arguments. It will allocate memory for the sensor data but the caller (in this case that is you) is responsible for freeing the memory after reading the sensor data. The method returns the number of values representing the sensor data.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{.cpp}
+```c++
 void BasicPlugin::update(sReal time_ms) {
     static unsigned long id1 = control->motors->getID("motor_left");
     static unsigned long id2 = control->motors->getID("motor_right");
@@ -178,12 +177,13 @@ void BasicPlugin::update(sReal time_ms) {
     control->motors->setMotorValue(id1, 5.0);
     free(sensorData);
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 
-Now we can do "make install" again, start the simulation, and we should see
-the robot following the wall!
+Now we can run
 
-The plugin source generated by the "cnp.sh" script includes many commented code,
-that gives examples of how to use the simulation modules like the "DataBroker",
-the "CFGManager", or the "MainGUI".  A separated documentation of these modules
-will be created soon.
+```shell
+make install
+```
+again, start the simulation, and we should see the robot following the wall!
+
+The plugin source generated by the *cnp.sh* script includes many commented code, that provides examples of how to use simulation modules such as `DataBroker`, `CFGManager`, or `MainGUI`.
