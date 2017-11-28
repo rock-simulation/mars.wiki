@@ -1,7 +1,9 @@
 <!-- GUI Overview -->
 ![gui_overview](images/mars_gui_overview.png)
 
-This is the default mars user interface when running in docking mode (Shortcut Strg+D). You can see a big 3D view and a tool panel on top.
+This is the default mars user interface when running in docking mode. You can see a big 3D view and a tool panel on top.
+
+The MARS GUI is completely modular and can be configured in the settings under MarsGui or live in the editor by dragging the widgets around. You also have the choice between a docked mode (single window with widgets) or windowed mode (every widget is its own window). You can toggle the mode with Strg+D or in the menu bar *View->Dock*
 
 ## 3D View
 The 3D view is displaying the visual components of a simulation onto the screen. You can move the camera with your arrow keys or by holding down the middle mouse button for translation in the plane of the cameras view or the right mouse button for zooming. If you hold down the left mouse button you can rotate the camera.
@@ -59,4 +61,4 @@ This window displays all available data streams generated and consumed by MARS a
 
 ![Configuration](images/settings.png)
 
-On this window you can find all available settings for MARS including graphics and simulation settings. More on that in a later tutorial <!-- TODO: Link tut -->
+On this window you can find all available settings for MARS including graphics and simulation settings. More on that in a later tutorial. <!-- TODO: Link tut -->
