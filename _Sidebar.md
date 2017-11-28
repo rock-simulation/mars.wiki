@@ -5,6 +5,7 @@
 ## Getting Started
 - [Installation](Home#installation)
 - [GUI Overview](GUI%20Overview)
+- [Settings](Settings)
 - [FAQ](FAQ)
 
 ## Tutorials
