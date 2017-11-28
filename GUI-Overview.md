@@ -32,3 +32,31 @@ The tool panel gives access to the most important features of MARS.
 1. DataBroker: Opens or closes the DataBroker
 1. DataBroker Connections: Opens or closes the DataBroker Connections View
 1. Configuration: Opens or closes the mars settings dialog.
+
+## Entity Viewer
+
+![Entity Viewer](images/entity_viewer.png)
+
+The Entity Viewer you can open with (13) in the tool panel lists all nodes, joints, motors, sensors, materials and lights currently loaded in the simulation. There is one quirk though. If you add or remove any entities while the window is open you have to use the UpdateTreeView button for the tree to be updated.
+
+You can also select a number of entities in the listing and delete them from the simulation by using thr Delete Entities button.
+
+On the right side the details of a selected item are shown. You can also manipulate them to alter the behavior of a specific item. More on that in a later tutorial. <!-- TODO: Link to tut -->
+
+## Console
+
+![Console](images/console.png)
+
+The Console is a window for all sorts of debug messages logged by the internal systems of MARS or loaded plugins. The checkboxes (de-)activate messages of a certain level.
+
+## DataBroker (Connection)
+
+![DataBroker](images/data_broker.png)
+
+This window displays all available data streams generated and consumed by MARS and its plugins. The Change View button is just used to alternate between two different styles of the detail representation.
+
+## Configuration
+
+![Configuration](images/settings.png)
+
+On this window you can find all available settings for MARS including graphics and simulation settings. More on that in a later tutorial <!-- TODO: Link tut -->
