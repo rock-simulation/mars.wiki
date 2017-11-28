@@ -15,7 +15,7 @@ The tool panel gives access to the most important features of MARS.
 1. Open: Opens a dialog to choose a file of one of the supported formats to load into the simulation.
 1. Clear Simulation: Removes all nodes of the running simulation and resets the scene.
 1. Reset Simulation: Resets a simulation to the state when it was loaded.
-1. MARS Scene: <!--?Save a simulation as mars scene? -- Crashes on save-->
+1. MARS Scene: <!-- ?Save a simulation as mars scene? Crashes on save -->
 1. Add Plane: Adds a plane primitive to the simulation.
 1. Add Box: Adds a box primitive to the simulation.
 1. Add Sphere: Adds a Sphere primitive to the simulation.
