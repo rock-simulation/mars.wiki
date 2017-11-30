@@ -11,7 +11,7 @@
 ## Tutorials
 - [Basic Plugin Creation](Basic%20Plugin)
 - [Basic use of Python scripting](Basic%20Python)
-- [Create a SMURF Scene](formats/SMURF%20Scenes)
+- [Create a SMURF Scene](SMURF%20Scenes)
 
 ## Simulation Models
 - [Compatible Formats](Formats)
