@@ -12,6 +12,7 @@
 - [Basic Plugin Creation](Basic%20Plugin)
 - [Basic use of Python scripting](Basic%20Python)
 - [Create a SMURF Scene](SMURF%20Scenes)
+- [Entity Manipulation](Entity%20Manipulation)
 
 ## Simulation Models
 - [Compatible Formats](Formats)

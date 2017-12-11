@@ -58,6 +58,7 @@ Toggles visibility of the x, y and z-axis indicators.
 Toggles visibility of a 3D grid around the axis indicators.
 
 ### showSelection
+If activated objects you select in the EntityViewer are rendered as wireframes in the 3D View.
 
 ### backfaceCulling
 En- or disables global backface culling.
