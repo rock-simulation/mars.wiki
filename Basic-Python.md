@@ -26,7 +26,9 @@ Thy python file that is loaded by MARS is:
 
     MARS_DEV_ROOT/install/configuration/mars_default/python/mars_plugin.py
 
+The file includes example code for the most currently supported
+functionality. A detailed documentation have to be created.
+
 The folder from where the file is loaded can be changed in the:
 
     MARS_DEV_ROOT/install/configuration/mars_default/pypath.yml
-
