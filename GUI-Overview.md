@@ -70,9 +70,9 @@ On this window you can find all available settings for MARS including graphics a
 
 ![Configuration](images/camera_config.png)
 
-Via the menu "View/Camera" predefined camera positions can be selected. The projection type of the camera (orthographic or perspective) can be changed in the Entity Viewer for the window (graphics/window). Also, how the mouse controls the camera can be configured. Options are:
+The menu "View/Camera" allows to select predefined camera positions. The projection type of the camera (orthographic or perspective) can be changed in the Entity Viewer for the window (graphics/window). Also, how the mouse controls the camera can be configured. Options are:
 
-- default: left -> orientation; middel -> move up/down -- left/rigth; right -> move forward/backward -- left/right
+- default: left -> orientation; middle -> move up/down -- left/right; right -> move forward/backward -- left/right
 - inverted: inverts the default control
 - osg: the OSG default control
 - iso: fixed camera orientation on x and y; left -> move forward/backward -- left/right; right -> rotate around z
