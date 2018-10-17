@@ -1,10 +1,6 @@
 <!-- GUI Overview -->
 
-[3D View](#3d_view)
-[Tool Panel](#tool_panel)
-[Entity Viewer](#entity_viewer)
-[Console](#console)
-[Configuration](#configuration)
+[3D View](#3d-view) | [Tool Panel](#tool-panel) | [Entity Viewer](#entity-viewer) | [Console](#console) | [Configuration](#configuration)
 
 ![gui_overview](images/mars_gui_overview.png)
 
