@@ -1,4 +1,11 @@
 <!-- GUI Overview -->
+
+[3D View](#3d_view)
+[Tool Panel](#tool_panel)
+[Entity Viewer](#entity_viewer)
+[Console](#console)
+[Configuration](#configuration)
+
 ![gui_overview](images/mars_gui_overview.png)
 
 This is the default mars user interface when running in docking mode. You can see a big 3D view and a tool panel on top.
@@ -59,6 +66,6 @@ This window displays all available data streams generated and consumed by MARS a
 
 ## Configuration
 
-![Configuration](images/settings.png)
+![Configuration](images/settings.pdf)
 
 On this window you can find all available settings for MARS including graphics and simulation settings. More on that in a later tutorial. <!-- TODO: Link tut -->
