@@ -1,6 +1,6 @@
 <!-- GUI Overview -->
 
-[3D View](#3d-view) | [Tool Panel](#tool-panel) | [Entity Viewer](#entity-viewer) | [Console](#console) | [Configuration](#configuration)
+[3D View](#3d-view) | [Tool Panel](#tool-panel) | [Entity Viewer](#entity-viewer) | [Console](#console) | [Configuration](#configuration) | [Camera Control](#camera-control)
 
 ![gui_overview](images/mars_gui_overview.png)
 
@@ -65,3 +65,19 @@ This window displays all available data streams generated and consumed by MARS a
 ![Configuration](images/settings2.png)
 
 On this window you can find all available settings for MARS including graphics and simulation settings. More on that in a later tutorial. <!-- TODO: Link tut -->
+
+## Camera Control
+
+![Configuration](images/camera_config.png)
+
+Via the menu "View/Camera" predefined camera positions can be selected. The projection type of the camera (orthographic or perspective) can be changed in the Entity Viewer for the window (graphics/window). Also, how the mouse controls the camera can be configured. Options are:
+
+- default: left -> orientation; middel -> move up/down -- left/rigth; right -> move forward/backward -- left/right
+- inverted: inverts the default control
+- osg: the OSG default control
+- iso: fixed camera orientation on x and y; left -> move forward/backward -- left/right; right -> rotate around z
+- trackball: left -> zoom in/out; middle -> rotate around camera pivot; right -> select object; key ',' set pivot to selected object or zero
+
+Beside the mouse, also the arrow keys can be used to control the camera. For instance, using the keys and the inverted mouse control is similar to a first person control.
+
+Additionally, a fixed pose for the camera can be configured in the Entity Viewer.
