@@ -62,6 +62,6 @@ This window displays all available data streams generated and consumed by MARS a
 
 ## Configuration
 
-![Configuration](images/settings.pdf)
+![Configuration](images/settings2.png)
 
 On this window you can find all available settings for MARS including graphics and simulation settings. More on that in a later tutorial. <!-- TODO: Link tut -->
