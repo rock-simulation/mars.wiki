@@ -88,7 +88,7 @@ We will have a closer look at the items in these lists in the following.
 | pivot | ? | ? |
 | visualsize | ? | ? |
 | movable | whether or not the object is fixed in the world | true / false |
-| mass | mass of the object in kg | double |
+| mass | mass of the object in kg (*note:* the mass is only applied if the density is set to *0*) | double |
 | density | density of the object in kg/m³ | double  |
 | material_id | index of the associated material | int ≥ 1
 | coll_bitmask | bitmask to define groups of collision objects | int < 65536 |
@@ -114,6 +114,8 @@ We will have a closer look at the items in these lists in the following.
 | cbounce |  | double |
 | cbounce_vel |  | double |
 | capprox | use of simplified friction pyramid | bool |
+| rolling_friction | friction value for rolling, if this property is set rolling friction is enabled | double |
+| rolling_friction2 | friction value for rolling in friction direction2, if not set the value of rolling_friction is used | double |
 | inertia | whether or not the defined inertias are used | bool |
 | i00 |  | double |
 | i01 |  | double |
@@ -172,12 +174,12 @@ We will have a closer look at the items in these lists in the following.
 | Variable | Description | Possible Values |
 |----------|-------------|-----------------|
 | index | running index of the *joints* | int ≥ 1 |
-| type | type of the joint | hinge, hinge2, slider, ball, universal, fixed |
+| type | type of the joint (*note:* a ball joint needs spring and damping properties set) | hinge, hinge2, slider, ball, universal, fixed |
 | nodeindex1 | index of first attached *node* | valid *node* id |
 | nodeindex2 | index of second attached *node* | valid *node* id |
 | anchorpos | *node* to which the *joint* is anchored | node1, node2, center, custom |
 | anchor | use this vector if anchorpos is set to custom | x, y, z: double |
-| axis1 | axis around / along which joint moves | x, y, z: double |
+| axis1 | axis around / along which joint moves (*note:* also the ball joint currently needs this property set) | x, y, z: double |
 | angle1_offset | initial offset of the joint | double |
 | lowStopAxis1 |  |
 | highStopAxis1 |  |
