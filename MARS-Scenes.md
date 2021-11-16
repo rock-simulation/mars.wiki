@@ -172,11 +172,11 @@ We will have a closer look at the items in these lists in the following.
 | Variable | Description | Possible Values |
 |----------|-------------|-----------------|
 | index | running index of the *joints* | int ≥ 1 |
-| type | type of the joint | hinge, slider |
+| type | type of the joint | hinge, hinge2, slider, ball, universal, fixed |
 | nodeindex1 | index of first attached *node* | valid *node* id |
 | nodeindex2 | index of second attached *node* | valid *node* id |
-| anchorpos | *node* to which the *joint* is anchored | valid *node* id |
-| anchor | pos to which the *joint* is anchored | position of *node* id |
+| anchorpos | *node* to which the *joint* is anchored | node1, node2, center, custom |
+| anchor | use this vector if anchorpos is set to custom | x, y, z: double |
 | axis1 | axis around / along which joint moves | x, y, z: double |
 | angle1_offset | initial offset of the joint | double |
 | lowStopAxis1 |  |
